@@ -245,6 +245,22 @@ jobs:
 
 ---
 
+## Rebuilding the combined walk animation
+
+`build_combined.py` uses the checked-in `left_walk.gif` and `right_walk.gif` to
+build and inspect a preview. Install Python with `numpy` and `Pillow`, then run
+this command from any working directory:
+
+```shell
+python build_combined.py
+```
+
+The script writes `combined_new.gif` and diagnostic images to `frames_tmp/`.
+It creates that directory when needed and does not overwrite the profile's
+`combined_walk.gif`; review the output before replacing the published animation.
+
+---
+
 ## ✅ Final verification checklist
 
 - [ ] Repo `charless-devs/charless-devs` is **public**
