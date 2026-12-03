@@ -127,6 +127,8 @@ responsive interfaces and practical backend systems.
 - 2026-11-25 ✨ Refreshed this profile README with a smoother walk animation
 <!--END_SECTION:activity-->
 
+<sub>⚡ This list refreshes automatically a few times a day.</sub>
+
 ### 🐍 Contribution Grid
 
 <div align="center">
