@@ -122,10 +122,10 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=charless-devs&show_icons=true&theme=transparent&hide_border=true&title_color=10b981&icon_color=10b981&text_color=0f172a&ring_color=10b981" alt="GitHub stats"/>
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=charless-devs&theme=transparent" alt="GitHub stats"/>
   <img height="185" src="https://streak-stats.demolab.com?user=charless-devs&theme=transparent&hide_border=true&currStreakNum=0f172a&sideNums=0f172a&currStreakLabel=10b981&sideLabels=64748b&dates=64748b&ring_border=10b981" alt="GitHub streak"/>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=charless-devs&layout=compact&theme=transparent&hide_border=true&title_color=10b981&text_color=0f172a" alt="Top languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=charless-devs&theme=transparent" alt="Top languages"/>
 </div>
 
 ---
