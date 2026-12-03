@@ -1,14 +1,17 @@
-"""Rebuild combined_walk.gif: crossfade + bg/char layer split (constant shifts)."""
+"""Build a preview GIF with crossfade and background/character layer shifts."""
+from pathlib import Path
+
 import numpy as np
 from PIL import Image, ImageSequence, ImageDraw
 
-BASE = r"C:\Users\Charles\Downloads\techstack"
+BASE = Path(__file__).resolve().parent
+OUTPUT_DIR = BASE / "frames_tmp"
 S_W = 145        # world (bg+terrain) shift: bg-phase optimal
 S_C = 140        # char shift: keeps helmet centre continuous (315.5 -> 315)
 N_FADE = 8
 
 def load(n):
-    im = Image.open(f"{BASE}\\{n}.gif")
+    im = Image.open(BASE / f"{n}.gif")
     return [np.asarray(f.convert("RGB"), dtype=np.float64)
             for f in ImageSequence.Iterator(im)]
 
@@ -198,12 +201,13 @@ print("\ncompB8 vs plain world@ g[8]: mean diff left of char (x<250):",
       round(float(chk[:, 470:].mean()), 2))
 
 # ---- save ----
+OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 sample = np.concatenate([f[::8, ::8].reshape(-1, 3) for f in frames], axis=0)
 palette = Image.fromarray(sample.reshape(-1, 1, 3).astype(np.uint8)).quantize(
     colors=256, method=Image.Quantize.MEDIANCUT)
 imgs = [Image.fromarray(f).quantize(palette=palette, dither=Image.Dither.NONE)
         for f in frames]
-imgs[0].save(f"{BASE}\\frames_tmp\\combined_new.gif", save_all=True,
+imgs[0].save(OUTPUT_DIR / "combined_new.gif", save_all=True,
              append_images=imgs[1:], duration=100, loop=0, disposal=2)
 print("saved frames_tmp/combined_new.gif")
 
@@ -218,7 +222,7 @@ for k, i in enumerate(idx):
     sheet.paste(Image.fromarray(frames[i]).resize((w, h), Image.NEAREST), (x, y))
     d.rectangle([x + 2, y + 2, x + 52, y + 18], fill="black")
     d.text((x + 5, y + 5), f"#{i}", fill="yellow")
-sheet.save(f"{BASE}\\frames_tmp\\transition.png")
+sheet.save(OUTPUT_DIR / "transition.png")
 # full-size post-fade frame for artifact check
-Image.fromarray(frames[40]).save(f"{BASE}\\frames_tmp\\new_40.png")
+Image.fromarray(frames[40]).save(OUTPUT_DIR / "new_40.png")
 print("saved transition.png, new_40.png")
