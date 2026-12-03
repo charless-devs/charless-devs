@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+
+# build_combined.py outputs
+frames_tmp/
+combined_new.gif
