@@ -22,6 +22,7 @@
 | `banner.gif` | Animated header banner |
 | `assets/typing.svg` | Animated typing tagline |
 | `.github/workflows/snake.yml` | Daily contribution-snake generator |
+| `.github/workflows/activity.yml` | Auto-updating recent-activity feed in the README |
 
 ---
 
@@ -268,6 +269,7 @@ It creates that directory when needed and does not overwrite the profile's
 - [ ] `assets/typing.svg` animates in the header
 - [ ] `banner.gif` renders at the top
 - [ ] `.github/workflows/snake.yml` present and first run succeeds (green ✔)
+- [ ] `.github/workflows/activity.yml` runs — recent activity refreshes automatically
 - [ ] Workflow permissions = "Read and write"
 - [ ] Placeholder email/LinkedIn links updated
 - [ ] Stats cards populate as commits accumulate
