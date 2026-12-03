@@ -103,9 +103,11 @@ React, Python, and database design fundamentals.
 <!-- Contribution metrics -->
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=charless-devs&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&ring_color=58a6ff)
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=charless-devs&theme=github_dark" alt="GitHub stats — stars, commits, PRs, issues, and repos contributed to"/>
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=charless-devs&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9)
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=charless-devs&theme=github_dark" alt="Top languages by repositories"/>
+
+<img height="165" src="https://streak-stats.demolab.com?user=charless-devs&theme=github-dark&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -116,7 +118,12 @@ I'm actively building full-stack and interactive projects, with a focus on clean
 responsive interfaces and practical backend systems.
 
 <!--START_SECTION:activity-->
-- 🚧 Recent activity will appear here once generated
+- 2026-12-02 🚀 Pushed new commits to [charless-devs/myCars](https://github.com/charless-devs/myCars)
+- 2026-11-29 ⭐ Starred 18 repositories to explore later
+- 2026-11-27 🚀 Pushed new commits to [charless-devs/quiznova-learning-platform](https://github.com/charless-devs/quiznova-learning-platform)
+- 2026-11-26 📦 Created repository [charless-devs/crush-moba-ako-haha](https://github.com/charless-devs/crush-moba-ako-haha) — a cheeky Tkinter prank
+- 2026-11-26 🚀 Pushed new commits to [charless-devs/myportfolio1.0v](https://github.com/charless-devs/myportfolio1.0v)
+- 2026-11-25 ✨ Refreshed this profile README with a smoother walk animation
 <!--END_SECTION:activity-->
 
 ### 🐍 Contribution Grid

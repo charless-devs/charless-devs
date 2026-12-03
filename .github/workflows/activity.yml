@@ -1,0 +1,100 @@
+name: 🕒 Update recent activity
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # refresh 4× a day
+  workflow_dispatch:          # allows manual "Run workflow"
+
+permissions:
+  contents: write             # lets the workflow commit the updated README
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: 📥 Checkout the profile repository
+        uses: actions/checkout@v4
+
+      - name: 🕒 Rewrite the activity section from public GitHub events
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+
+            const { data: events } = await github.request(
+              "GET /users/{username}/events/public",
+              { username: context.repo.owner, per_page: 100 }
+            );
+
+            const lines = [];
+            for (const event of events) {
+              const date = event.created_at.slice(0, 10);
+              const repo = `[${event.repo.name}](https://github.com/${event.repo.name})`;
+              let line = null;
+
+              if (event.type === "PushEvent") {
+                const commits = (event.payload.commits || []).length || 1;
+                line = `- ${date} 🚀 Pushed ${commits} commit${commits > 1 ? "s" : ""} to ${repo}`;
+              } else if (event.type === "CreateEvent") {
+                if (event.payload.ref_type === "repository") {
+                  line = `- ${date} 📦 Created repository ${repo}`;
+                } else if (event.payload.ref_type === "branch" && event.payload.ref) {
+                  line = `- ${date} 🌱 Created branch \`${event.payload.ref}\` in ${repo}`;
+                }
+              } else if (event.type === "ReleaseEvent") {
+                line = `- ${date} 🎉 Released \`${event.payload.release.tag_name}\` in ${repo}`;
+              } else if (event.type === "PullRequestEvent") {
+                const pr = event.payload.pull_request;
+                const action = pr.merged_at ? "Merged" : pr.state === "closed" ? "Closed" : "Opened";
+                line = `- ${date} 🔀 ${action} PR [#${pr.number}](${pr.html_url}) in ${repo}`;
+              } else if (event.type === "IssuesEvent") {
+                const issue = event.payload.issue;
+                const action = event.payload.action === "closed" ? "Closed" : event.payload.action === "reopened" ? "Reopened" : "Opened";
+                line = `- ${date} 🐛 ${action} issue [#${issue.number}](${issue.html_url}) in ${repo}`;
+              } else if (event.type === "ForkEvent") {
+                line = `- ${date} 🔱 Forked ${repo}`;
+              }
+
+              if (line && !lines.includes(line)) lines.push(line);
+              if (lines.length >= 6) break;
+            }
+
+            if (lines.length === 0) {
+              core.info("No public activity found — README left untouched.");
+              return;
+            }
+
+            const readme = fs.readFileSync("README.md", "utf8");
+            const start = "<!--START_SECTION:activity-->";
+            const end = "<!--END_SECTION:activity-->";
+            const startIndex = readme.indexOf(start);
+            const endIndex = readme.indexOf(end);
+            if (startIndex === -1 || endIndex === -1 || endIndex < startIndex) {
+              core.setFailed("Activity markers missing from README.md");
+              return;
+            }
+
+            const updated =
+              readme.slice(0, startIndex + start.length) +
+              "\n" + lines.join("\n") + "\n" +
+              readme.slice(endIndex);
+
+            if (updated === readme) {
+              core.info("Activity section already up to date.");
+              return;
+            }
+            fs.writeFileSync("README.md", updated);
+
+      - name: 💾 Commit the refreshed activity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README.md already up to date."
+          else
+            git commit -m "⚡ Update README with the recent activity"
+            git push
+          fi
