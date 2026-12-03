@@ -20,16 +20,17 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **full-stack web developer and IT student**, focused on building **interactive, 3D, and robust digital experiences** — from pixel-perfect front-ends to reliable server-side systems.
+I'm a **full-stack web developer and application developer** focused on building **interactive, 3D, and AI-assisted digital experiences**. What I love most is turning raw ideas into creative, functional realities — blending design, interactivity, and solid engineering from pixel-perfect front-ends to reliable server-side systems.
 
-- 🎓 BS Information Technology student — turning classroom concepts into real, working products
-- 🌐 Full-stack: modern **React** front-ends backed by **Node.js, Flask, and PHP** services
-- 🕹️ Passionate about **3D and interactive web experiences** that feel alive in the browser
-- 🌱 Always learning, always building
+- 🎓 BS Information Technology student — turning ideas and classroom concepts into real, working products, problem-solving tools, and scalable applications
+- 🌐 Full-stack development: crafting responsive, modern **React** front-ends backed by reliable **Node.js** and **Flask** services
+- 🤖 AI-assisted workflow: leveraging **OpenCode**, **Claude Code**, **Gemini**, and **ChatGPT** to accelerate architecture planning, rapid prototyping, debugging, and agentic terminal development
+- 🌱 Always learning, always building — constantly exploring new technologies, **3D web design**, and creative interfaces to push what's possible in the browser
 - 🚀 Open to collaboration on web, data, and interactive 3D projects
 
-**Current focus:** building reliable full-stack features and strengthening
-React, Python, and database design fundamentals.
+**Current focus:** my focus for this month is building interactive websites and
+practical tools while strengthening my **React**, **Python**, and **database design**
+fundamentals. Lots of new projects in the works — stay tuned! 🚧
 
 ---
 
