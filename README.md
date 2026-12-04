@@ -119,12 +119,12 @@ I'm actively building full-stack and interactive projects, with a focus on clean
 responsive interfaces and practical backend systems.
 
 <!--START_SECTION:activity-->
-- 2026-12-02 🚀 Pushed new commits to [charless-devs/myCars](https://github.com/charless-devs/myCars)
-- 2026-11-29 ⭐ Starred 18 repositories to explore later
-- 2026-11-27 🚀 Pushed new commits to [charless-devs/quiznova-learning-platform](https://github.com/charless-devs/quiznova-learning-platform)
-- 2026-11-26 📦 Created repository [charless-devs/crush-moba-ako-haha](https://github.com/charless-devs/crush-moba-ako-haha) — a cheeky Tkinter prank
-- 2026-11-26 🚀 Pushed new commits to [charless-devs/myportfolio1.0v](https://github.com/charless-devs/myportfolio1.0v)
-- 2026-11-25 ✨ Refreshed this profile README with a smoother walk animation
+- 2026-12-03 🚀 Pushed 1 commit to [charless-devs/charless-devs](https://github.com/charless-devs/charless-devs)
+- 2026-12-02 🚀 Pushed 1 commit to [charless-devs/myCars](https://github.com/charless-devs/myCars)
+- 2026-11-27 🚀 Pushed 1 commit to [charless-devs/quiznova-learning-platform](https://github.com/charless-devs/quiznova-learning-platform)
+- 2026-11-26 🚀 Pushed 1 commit to [charless-devs/myportfolio1.0v](https://github.com/charless-devs/myportfolio1.0v)
+- 2026-11-26 🌱 Created branch `main` in [charless-devs/crush-moba-ako-haha](https://github.com/charless-devs/crush-moba-ako-haha)
+- 2026-11-25 🚀 Pushed 1 commit to [charless-devs/charless-devs](https://github.com/charless-devs/charless-devs)
 <!--END_SECTION:activity-->
 
 <sub>⚡ This list refreshes automatically a few times a day.</sub>
