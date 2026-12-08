@@ -119,12 +119,12 @@ I'm actively building full-stack and interactive projects, with a focus on clean
 responsive interfaces and practical backend systems.
 
 <!--START_SECTION:activity-->
+- 2026-12-07 🚀 Pushed 1 commit to [charless-devs/crmobk](https://github.com/charless-devs/crmobk)
 - 2026-12-04 🚀 Pushed 1 commit to [charless-devs/crmobk](https://github.com/charless-devs/crmobk)
 - 2026-12-03 🚀 Pushed 1 commit to [charless-devs/charless-devs](https://github.com/charless-devs/charless-devs)
 - 2026-12-02 🚀 Pushed 1 commit to [charless-devs/myCars](https://github.com/charless-devs/myCars)
 - 2026-11-27 🚀 Pushed 1 commit to [charless-devs/quiznova-learning-platform](https://github.com/charless-devs/quiznova-learning-platform)
 - 2026-11-26 🚀 Pushed 1 commit to [charless-devs/myportfolio1.0v](https://github.com/charless-devs/myportfolio1.0v)
-- 2026-11-26 🌱 Created branch `main` in [charless-devs/crush-moba-ako-haha](https://github.com/charless-devs/crush-moba-ako-haha)
 <!--END_SECTION:activity-->
 
 <sub>⚡ This list refreshes automatically a few times a day.</sub>
