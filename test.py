@@ -15,3 +15,4 @@ frames[0].save(
     loop=0,
     disposal=2,
 )
+
