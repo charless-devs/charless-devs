@@ -16,3 +16,4 @@ frames[0].save(
     disposal=2,
 )
 
+
