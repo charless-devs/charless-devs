@@ -2,7 +2,7 @@
 
 # Hi, I'm Charles 👋
 
-### Charles Restan G. Lambuson — Full-Stack Web Developer & IT Student
+### Charles Restan G. Lambuson — Full-Stack Web Developer
 
 ![GitHub followers](https://img.shields.io/github/followers/charless-devs?style=flat-square&label=Followers&color=0ea5e9)
 ![Profile views](https://komarev.com/ghpvc/?username=charless-devs&style=flat-square&color=0ea5e9)
